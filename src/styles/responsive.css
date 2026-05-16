@@ -1,0 +1,52 @@
+/* Desktop First Responsive Overrides */
+
+/* Tablet (768px - 1024px) */
+@media (max-width: 1024px) {
+  /* Login Screen split adjustment */
+  .login-grid {
+    grid-template-columns: 1fr;
+  }
+  .login-info-panel {
+    display: none; /* Hide promo panel on tablet/mobile for focus */
+  }
+  
+  /* Dashboard layout */
+  .app-container {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .sidebar-nav {
+    display: flex;
+    overflow-x: auto;
+    padding: 0;
+  }
+  .nav-item {
+    border-left: none;
+    border-bottom: 4px solid transparent;
+    white-space: nowrap;
+  }
+  .nav-item.active {
+    border-left: none;
+    border-bottom: 4px solid var(--color-primary);
+  }
+}
+
+/* Mobile (360px - 480px) */
+@media (max-width: 640px) {
+  .dashboard-content {
+    padding: var(--spacing-4);
+  }
+  
+  .kpi-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .data-table-wrapper {
+    overflow-x: auto;
+  }
+}
